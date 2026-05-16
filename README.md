@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there! 👋 I'm Luigi Bove
 
-<!--
-**LuigiBove1/LuigiBove1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science Student** at University of Naples Federico II.
 
-Here are some ideas to get you started:
+I'm currently building a strong, academic foundation in software engineering and algorithms. While I enjoy exploring all aspects of computer science to find my true calling, I have a deep fascination for **Artificial Intelligence** 🤖 and **Cybersecurity** 🛡️.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ My Tech Stack (University & Personal study):
+*   **Core Languages:** C, C++, Java
+*   **Databases & Tools:** PostgreSQL, Docker
+*   **Web Basics:** HTML, CSS
+
+#### 🌱 What I'm currently doing:
+*   Strengthening my core programming skills through university projects.
+*   Exploring the tech landscape to understand how complex systems work under the hood.
+*   Keeping an eye on modern AI developments and basic security concepts.
+
+#### 📫 Let's connect!
+*   **Email:** luigibove1000@gmail.com
